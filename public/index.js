@@ -167,5 +167,6 @@ export const questions = [
 ];
 
 import person from "./person.png";
+import aboutDoodle from "./about-me.png";
 
-export { person };
+export { person, aboutDoodle };
