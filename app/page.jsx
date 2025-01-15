@@ -43,7 +43,7 @@ export default async function Home() {
 
       {/* Mobile/Tablet */}
       <div className="xl:hidden">
-        <div className="flex flex-col h-screen justify-center px-5 gap-5 text-center">
+        <div className="flex flex-col mt-[50px] md:mt-[100px] justify-center px-5 gap-5 text-center">
           <div>
             <h1 className="text-3xl leading-tight font-semibold">
               <span className="text-muted-foreground">Hey there, I'm</span>{" "}
