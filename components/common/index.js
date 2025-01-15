@@ -12,6 +12,23 @@ import {
   Twitter,
   Linkedin,
 } from "lucide-react";
+import { IoLogoHtml5 } from "react-icons/io";
+import { ImGit } from "react-icons/im";
+import { TbBrandNextjs } from "react-icons/tb";
+import { SiTypescript, SiTailwindcss } from "react-icons/si";
+import { FaReact } from "react-icons/fa";
+import { DiCss3Full, DiJavascript1 } from "react-icons/di";
+// import {
+//   CssSVG,
+//   FigmaSVG,
+//   GitSVG,
+//   HtmlSVG,
+//   JavascriptSVG,
+//   NextSVG,
+//   ReactSVG,
+//   TailwindSVG,
+//   TypescriptSVG,
+// } from "./svgs";
 
 export const navLinks = [
   {
@@ -78,6 +95,44 @@ export const navLinks = [
   },
 ];
 
+export const SideBar = [
+  {
+    id: 1,
+    label: "About",
+    href: "/",
+  },
+
+  // {
+  //   id: 2,
+  //   label: "Education",
+  //   href: "/education",
+  // },
+
+  {
+    id: 3,
+    label: "Skills",
+    href: "/skills",
+  },
+
+  {
+    id: 4,
+    label: "Projects",
+    href: "/projects",
+  },
+
+  {
+    id: 5,
+    label: "Blog",
+    href: "https://bloggng.netlify.app",
+  },
+
+  {
+    id: 6,
+    label: "Contact",
+    href: "/contact",
+  },
+];
+
 export const heroIcons = [
   {
     id: 1,
@@ -101,5 +156,75 @@ export const heroIcons = [
     id: 4,
     icon: Instagram,
     href: "https://instagram.com/xixiv.manuel/",
+  },
+];
+
+export const technologies = [
+  {
+    id: 1,
+    label: "HTML",
+    icon: <IoLogoHtml5 />,
+    color: "#F16529",
+  },
+
+  {
+    id: 2,
+    label: "CSS",
+    icon: <DiCss3Full />,
+    color: "#2965F1",
+  },
+
+  {
+    id: 3,
+    label: "JavaScript",
+    icon: <DiJavascript1 />,
+    color: "#F7DF1E",
+  },
+
+  {
+    id: 4,
+    label: "TailwindCSS",
+    icon: <SiTailwindcss />,
+    color: "#07B7D4",
+  },
+
+  {
+    id: 5,
+    label: "Git",
+    icon: <ImGit />,
+    color: "#F05032",
+  },
+
+  // {
+  //   id: 6,
+  //   label: "GitHub",
+  //   icon: GitSVG,
+  // },
+
+  // {
+  //   id: 7,
+  //   label: "Figma",
+  //   icon: FigmaSVG,
+  // },
+
+  {
+    id: 8,
+    label: "ReactJS",
+    icon: <FaReact />,
+    color: "#60DAFB",
+  },
+
+  {
+    id: 9,
+    label: "TypeScript",
+    icon: <SiTypescript />,
+    color: "#3074C0",
+  },
+
+  {
+    id: 10,
+    label: "NextJS",
+    icon: <TbBrandNextjs />,
+    color: "#111",
   },
 ];

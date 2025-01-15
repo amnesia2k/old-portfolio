@@ -1,8 +1,12 @@
-import { Inter } from "next/font/google";
+import { Host_Grotesk, Nunito, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import SideMenu from "@/components/common/SideMenu";
+import { ThemeProvider } from "@/components/theme-provider";
+import Toggles from "@/components/Toggles";
+import { Toaster } from "sonner";
+import TopBar from "@/components/common/TopBar";
 
-const inter = Inter({ weight: "400", subsets: ["latin"] });
+const hostGrotesk = Space_Grotesk({ weight: "400", subsets: ["latin"] });
 
 export const metadata = {
   title: "Olatilewa | Portfolio",
@@ -11,10 +15,39 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body className={`${inter.className} antialiased flex gap-20`}>
-        <SideMenu className="fixed left-0 top-0 h-full w-[50px]" />
-        <main className="flex-1 ml-[70px]">{children}</main>
+    <html lang="en" suppressHydrationWarning>
+      <body className={`${hostGrotesk.className} antialiased`}>
+        <Toaster richColors position="top-right" />
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange
+        >
+          <main className="hidden xl:flex items-center justify-center">
+            <div>
+              <SideMenu />
+            </div>
+
+            <div className="flex-grow pl-[90px]">{children}</div>
+
+            <div className="pr-[60px]">
+              <Toggles />
+            </div>
+          </main>
+
+          <main className="xl:hidden">
+            <div>
+              <TopBar />
+            </div>
+
+            <div className="">{children}</div>
+
+            {/* <div className="pr-[60px]">
+              <Toggles />
+            </div> */}
+          </main>
+        </ThemeProvider>
       </body>
     </html>
   );
