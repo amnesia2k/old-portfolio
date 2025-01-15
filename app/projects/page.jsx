@@ -7,9 +7,10 @@ import { cache } from "react";
 const getProjects = cache(async () => {
   const baseUrl =
     process.env.NODE_ENV === "production"
-      ? `https://${process.env.URL}` // Netlify URL or production API URL
+      ? process.env.URL
       : process.env.NEXT_PUBLIC_BASE_URL; // Local dev URL from Next.js
 
+  // ? `https://${process.env.URL}` // Netlify URL or production API URL
   if (!baseUrl) {
     throw new Error("Base URL is not set");
   }

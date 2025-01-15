@@ -68,7 +68,12 @@ const TopBar = () => {
             {SideBar.map(({ id, label, href }) => {
               const isActive = pathname === href;
               return (
-                <li key={id} className="">
+                <li
+                  key={id}
+                  onClick={() => {
+                    setOpen(false);
+                  }}
+                >
                   {id !== 5 ? (
                     <Link
                       href={href}
