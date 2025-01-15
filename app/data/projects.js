@@ -48,7 +48,7 @@ export const projects = [
     id: 6,
     title: "My Portfolio",
     technologies: ["NextJS", "TailwindCSS", "ReactJS"],
-    link: "https://example.com/film-radar",
+    link: "https://olathedev.netlify.app/",
     github: "https://github.com/amnesia2k/portfolio",
     image: "/projects/portfolio.png",
   },

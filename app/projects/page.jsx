@@ -5,14 +5,20 @@ import Image from "next/image";
 import { cache } from "react";
 
 const getProjects = cache(async () => {
-  const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL}/api/projects`);
+  const baseUrl =
+    process.env.NODE_ENV === "production"
+      ? `https://${process.env.URL}` // replace with your Netlify URL
+      : process.env.NEXT_PUBLIC_BASE_URL; // Next.js base URL for local dev
+
+  const res = await fetch(`${baseUrl}/api/projects`);
   if (!res.ok) throw new Error("Failed to fetch projects");
+  // console.log(res);
   return res.json();
 });
 
 export default async function ProjectsPage() {
   const projects = await getProjects();
-  // console.log(projects);
+  console.log(projects);
 
   return (
     <>
