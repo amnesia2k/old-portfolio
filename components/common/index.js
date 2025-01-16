@@ -16,19 +16,11 @@ import { IoLogoHtml5 } from "react-icons/io";
 import { ImGit } from "react-icons/im";
 import { TbBrandNextjs } from "react-icons/tb";
 import { SiTypescript, SiTailwindcss } from "react-icons/si";
-import { FaReact } from "react-icons/fa";
+import { FaReact, FaInstagram } from "react-icons/fa";
 import { DiCss3Full, DiJavascript1 } from "react-icons/di";
-// import {
-//   CssSVG,
-//   FigmaSVG,
-//   GitSVG,
-//   HtmlSVG,
-//   JavascriptSVG,
-//   NextSVG,
-//   ReactSVG,
-//   TailwindSVG,
-//   TypescriptSVG,
-// } from "./svgs";
+import { FiGithub } from "react-icons/fi";
+import { RiTwitterXFill } from "react-icons/ri";
+import { CiLinkedin } from "react-icons/ci";
 
 export const navLinks = [
   {
@@ -133,28 +125,28 @@ export const SideBar = [
   },
 ];
 
-export const heroIcons = [
+export const socialLinks = [
   {
     id: 1,
-    icon: Github,
+    icon: <FiGithub />,
     href: "https://github.com/amnesia2k",
   },
 
   {
     id: 2,
-    icon: Twitter,
+    icon: <RiTwitterXFill />,
     href: "https://x.com/@ola_the_dev",
   },
 
   {
     id: 3,
-    icon: Linkedin,
+    icon: <CiLinkedin />,
     href: "https://linkedin.com/in/olatilewaolatoye/",
   },
 
   {
     id: 4,
-    icon: Instagram,
+    icon: <FaInstagram />,
     href: "https://instagram.com/xixiv.manuel/",
   },
 ];

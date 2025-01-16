@@ -32,7 +32,7 @@ const TopBar = () => {
   });
 
   return (
-    <header className="flex w-full justify-between items-center p-[30px]">
+    <header className="flex w-full justify-between items-center p-5">
       {/* Logo */}
       <Link
         href="/"
@@ -97,14 +97,6 @@ const TopBar = () => {
               );
             })}
           </ul>
-
-          {/* <Link
-            href="/cart"
-            onClick={toggleMenu}
-            className="flex items-center space-x-2"
-          >
-            <span>My Cart</span>
-          </Link> */}
         </div>
       </aside>
     </header>

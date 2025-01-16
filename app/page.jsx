@@ -9,7 +9,7 @@ export default async function Home() {
       <div className="hidden xl:flex items-center justify-center h-full gap-5 px-12">
         <div className="flex flex-col h-screen justify-center gap-5 w-[600px]">
           <div>
-            <h1 className="text-6xl leading-tight font-semibold">
+            <h1 className="text-[50px] leading-tight font-semibold">
               <span className="text-muted-foreground">Hey there, I'm</span>{" "}
               <br />
               Olatoye Olatilewa
@@ -43,7 +43,7 @@ export default async function Home() {
 
       {/* Mobile/Tablet */}
       <div className="xl:hidden">
-        <div className="flex flex-col mt-[50px] md:mt-[100px] justify-center px-5 gap-5 text-center">
+        <div className="flex flex-col justify-center px-5 gap-5 text-center md:w-[600px]">
           <div>
             <h1 className="text-3xl leading-tight font-semibold">
               <span className="text-muted-foreground">Hey there, I'm</span>{" "}

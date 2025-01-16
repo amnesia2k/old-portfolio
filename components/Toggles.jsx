@@ -1,5 +1,5 @@
 import { ModeToggle } from "./mode-toggle";
-// import SocialsButton from "./SocialsButton";
+import SocialsButton from "./social-button";
 
 const Toggles = () => {
   return (
@@ -8,9 +8,9 @@ const Toggles = () => {
         <ModeToggle />
       </div>
 
-      {/* <div className="absolute bottom-5">
+      <div className="absolute bottom-5">
         <SocialsButton />
-      </div> */}
+      </div>
     </div>
   );
 };
