@@ -15,11 +15,11 @@ const getProjects = cache(async () => {
     throw new Error("Base URL is not set");
   }
 
-  const res = await fetch(`${baseUrl}/api/projects`);
+  const res = await fetch(`${baseUrl}/api/projects`, { cache: "no-store" });
   if (!res.ok) {
     throw new Error(`Failed to fetch projects from ${baseUrl}`);
   }
-  // console.log(res);
+  console.log("Fetching fresh projects:", res);
   return res.json();
 });
 
@@ -28,7 +28,7 @@ export default async function ProjectsPage() {
 
   try {
     projects = await getProjects();
-    // console.log(projects);
+    console.log(projects);
   } catch (error) {
     console.error("Error fetching projects:", error);
     projects = []; // Default to an empty array if fetching fails
