@@ -99,7 +99,7 @@ export default function ContactPage() {
         <div className="flex flex-col justify-center text-center">
           <div className="max-w-[400px] mx-auto flex flex-col gap-3">
             <h3 className="text-[24px] font-semibold">Get in Touch</h3>
-            <p className="text-[14px]">
+            <p className="text-[14px] px-5">
               I’m always open to collaborating on exciting projects or
               discussing how I can help bring your ideas to life. Let’s create
               something amazing together!

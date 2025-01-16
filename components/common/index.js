@@ -147,7 +147,7 @@ export const socialLinks = [
   {
     id: 4,
     icon: <FaInstagram />,
-    href: "https://instagram.com/xixiv.manuel/",
+    href: "https://instagram.com/ola_the_dev_",
   },
 ];
 
