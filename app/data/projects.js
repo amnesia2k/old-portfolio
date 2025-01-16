@@ -52,4 +52,13 @@ export const projects = [
     github: "https://github.com/amnesia2k/portfolio",
     image: "/projects/portfolio.png",
   },
+
+  {
+    id: 7,
+    title: "Vossé",
+    technologies: ["ReactJS", "TailwindCSS"],
+    link: "https://vosse.ca",
+    github: "https://github.com/amnesia2k/vosse",
+    image: "/projects/vosse.png",
+  },
 ];

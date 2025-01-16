@@ -82,16 +82,13 @@ export default async function ProjectsPage() {
                 />
                 <CardDescription className="text-black dark:text-white p-3 flex flex-col gap-1">
                   <h3 className="text-lg font-semibold">{item?.title}</h3>
-                  <p className="text-md leading-5 text-[#5e5c5c] dark:text-[#cac7c7] font-semibold">
-                    {item?.description}
-                  </p>
                   <p className="text-base font-medium italic">
                     {item?.technologies.join(" + ")}
                   </p>
-                  <div className="flex items-center gap-5">
+                  <div className="flex items-center gap-5 pt-2">
                     <a
                       href={item?.github}
-                      className="flex items-center gap-[5px] text-md font-semibold"
+                      className="flex items-center gap-[5px] text-md"
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -101,7 +98,7 @@ export default async function ProjectsPage() {
 
                     <a
                       href={item?.link}
-                      className="flex items-center gap-[5px] text-md font-semibold"
+                      className="flex items-center gap-[5px] text-md"
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -160,16 +157,13 @@ export default async function ProjectsPage() {
                     />
                     <CardDescription className="text-black dark:text-white p-3 flex flex-col gap-1">
                       <h3 className="text-lg font-semibold">{item?.title}</h3>
-                      <p className="text-md leading-5 text-[#5e5c5c] dark:text-[#cac7c7] font-semibold">
-                        {item?.description}
-                      </p>
                       <p className="text-base font-medium italic">
                         {item?.technologies.join(" + ")}
                       </p>
-                      <div className="flex items-center gap-5">
+                      <div className="flex items-center gap-5 pt-2">
                         <a
                           href={item?.github}
-                          className="flex items-center gap-[5px] text-md font-semibold"
+                          className="flex items-center gap-[5px] text-md"
                           target="_blank"
                           rel="noreferrer"
                         >
@@ -179,7 +173,7 @@ export default async function ProjectsPage() {
 
                         <a
                           href={item?.link}
-                          className="flex items-center gap-[5px] text-md font-semibold"
+                          className="flex items-center gap-[5px] text-md"
                           target="_blank"
                           rel="noreferrer"
                         >

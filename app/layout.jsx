@@ -1,16 +1,4 @@
-import {
-  Encode_Sans_Condensed,
-  Host_Grotesk,
-  Jersey_15,
-  Jersey_25,
-  Jersey_25_Charted,
-  Kanit,
-  Noto_Sans_Hatran,
-  Nunito,
-  Oswald,
-  Space_Grotesk,
-  Space_Mono,
-} from "next/font/google";
+import { Inconsolata } from "next/font/google";
 import "./globals.css";
 import SideMenu from "@/components/common/SideMenu";
 import { ThemeProvider } from "@/components/theme-provider";
@@ -19,7 +7,7 @@ import { Toaster } from "sonner";
 import TopBar from "@/components/common/TopBar";
 import SocialsButton from "@/components/social-button";
 
-const hostGrotesk = Kanit({
+const hostGrotesk = Inconsolata({
   weight: "400",
   subsets: ["latin"],
 });
