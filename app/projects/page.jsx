@@ -149,7 +149,7 @@ export default async function ProjectsPage() {
                 .map((item) => (
                   <Card
                     key={item?.id}
-                    className="rounded-lg shadow-md dark:shadow-[#181c14] p-0 hover:-translate-y-[10px] transition-all"
+                    className="rounded-lg shadow-md dark:shadow-[#181c14] p-0"
                   >
                     <Image
                       src={item?.image}

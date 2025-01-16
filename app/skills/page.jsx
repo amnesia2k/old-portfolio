@@ -6,10 +6,10 @@ export default function SkillPage() {
     <>
       {/* Desktop */}
       <div className="hidden xl:flex items-center justify-center gap-5">
-        <div className="max-w-[500px]">
-          <h3 className="text-[48px] leading-[64px] font-[700] w-[459px]">
+        <div className="max-w-[520px]">
+          <h3 className="text-[48px] leading-[64px] font-[700] w-[520px]">
             Frontend Technologies{" "}
-            <span className="text-muted-foreground"> I Build</span> With
+            <span className="text-muted-foreground"> I Work</span> With
           </h3>
           <p className="text-[16px] leading-[24px] text-primary mt-[24px] w-[445px]">
             I’ve worked with a variety of tools on personal, professional, and
@@ -19,7 +19,7 @@ export default function SkillPage() {
           </p>
         </div>
 
-        <div className="flex justify-center items-center mt-[40px] lg:mt-[0] pb-5">
+        <div className="flex justify-center items-center mt-[40px] lg:mt-[0] pb-5 w-[500px]">
           <ul className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-2 gap-x-[24px] space-y-3">
             {technologies.map(({ id, label, icon, color }) => (
               <li
@@ -47,7 +47,7 @@ export default function SkillPage() {
           <div className="max-w-[400px] mx-auto flex flex-col gap-3">
             <h3 className="text-[24px] font-semibold">
               Frontend Technologies{" "}
-              <span className="text-muted-foreground"> I Build</span> With
+              <span className="text-muted-foreground"> I Work</span> With
             </h3>
             <p className="text-[14px]">
               I’ve worked with a variety of tools on personal, professional, and
