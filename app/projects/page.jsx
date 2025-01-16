@@ -85,10 +85,10 @@ export default async function ProjectsPage() {
                   <p className="text-base font-medium italic">
                     {item?.technologies.join(" + ")}
                   </p>
-                  <div className="flex items-center gap-5">
+                  <div className="flex items-center gap-5 pt-2">
                     <a
                       href={item?.github}
-                      className="flex items-center gap-[5px] text-md font-semibold"
+                      className="flex items-center gap-[5px] text-md"
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -98,7 +98,7 @@ export default async function ProjectsPage() {
 
                     <a
                       href={item?.link}
-                      className="flex items-center gap-[5px] text-md font-semibold"
+                      className="flex items-center gap-[5px] text-md"
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -163,7 +163,7 @@ export default async function ProjectsPage() {
                       <div className="flex items-center gap-5 pt-2">
                         <a
                           href={item?.github}
-                          className="flex items-center gap-[5px] text-md font-semibold"
+                          className="flex items-center gap-[5px] text-md"
                           target="_blank"
                           rel="noreferrer"
                         >
@@ -173,7 +173,7 @@ export default async function ProjectsPage() {
 
                         <a
                           href={item?.link}
-                          className="flex items-center gap-[5px] text-md font-semibold"
+                          className="flex items-center gap-[5px] text-md"
                           target="_blank"
                           rel="noreferrer"
                         >
