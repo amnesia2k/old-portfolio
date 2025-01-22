@@ -107,36 +107,6 @@ const SocialsButton = () => {
           </a>
         ))}
       </FloatButton.Group>
-      {/* <FloatButton.Group
-        trigger="click"
-        type="default"
-        icon={
-          <Link className="h-[22px] w-[22px] dark:bg-black text-black dark:text-white" />
-        }
-        className="custom-float-group mx-3"
-      >
-        <motion.div
-          variants={socialContainer}
-          initial="hidden"
-          animate="animate"
-          className="grid gap-5"
-        >
-          {socialLinks.map(({ id, icon, href }) => (
-            <Button
-              key={id}
-              variant="ghost"
-              className="w-[50px] h-[50px] p-5 rounded-full shadow-lg border"
-            >
-              <a href={href} target="_blank" rel="noopener noreferrer">
-                <FloatButton
-                  icon={icon}
-                  className="h-[22px] bg-transparent w-[22px] text-black dark:text-white"
-                />
-              </a>
-            </Button>
-          ))}
-        </motion.div>
-      </FloatButton.Group> */}
     </div>
   );
 };
