@@ -43,7 +43,7 @@ export default function SkillPage() {
 
       {/* Mobile/Tablet */}
       <div className="xl:hidden">
-        <div className="flex flex-col justify-center px-5 text-center">
+        <div className="flex flex-col mb-[60px] justify-center px-5 text-center">
           <div className="max-w-[400px] mx-auto flex flex-col gap-3">
             <h3 className="text-[24px] font-semibold">
               Frontend Technologies{" "}

@@ -219,4 +219,11 @@ export const technologies = [
     icon: <TbBrandNextjs />,
     color: "#111",
   },
+
+  {
+    id: 11,
+    label: "React Native",
+    icon: <FaReact />,
+    color: "#60DAFB",
+  },
 ];

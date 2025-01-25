@@ -96,7 +96,7 @@ export default function ContactPage() {
 
       {/* Mobile/Tablets */}
       <div className="xl:hidden">
-        <div className="flex flex-col justify-center text-center">
+        <div className="flex flex-col mb-[60px] justify-center text-center">
           <div className="max-w-[400px] mx-auto flex flex-col gap-3">
             <h3 className="text-[24px] font-semibold">Get in Touch</h3>
             <p className="text-[14px] px-5">

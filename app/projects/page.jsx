@@ -19,7 +19,7 @@ const getProjects = cache(async () => {
   if (!res.ok) {
     throw new Error(`Failed to fetch projects from ${baseUrl}`);
   }
-  console.log("Fetching fresh projects:", res);
+  // console.log("Fetching fresh projects:", res);
   return res.json();
 });
 
@@ -28,7 +28,7 @@ export default async function ProjectsPage() {
 
   try {
     projects = await getProjects();
-    console.log(projects);
+    // console.log(projects);
   } catch (error) {
     console.error("Error fetching projects:", error);
     projects = []; // Default to an empty array if fetching fails
@@ -114,7 +114,7 @@ export default async function ProjectsPage() {
 
       {/* Mobile/Tablet */}
       <div className="xl:hidden">
-        <div className="flex flex-col justify-center px-5">
+        <div className="flex flex-col mb-[60px] justify-center px-5">
           <div className="max-w-[400px] mx-auto flex flex-col items-center gap-3 text-center">
             <h3 className="text-[24px] font-semibold">
               <span className="text-muted-foreground">I enjoy creating</span>{" "}

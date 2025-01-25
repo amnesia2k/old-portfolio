@@ -3,6 +3,9 @@ import { heroImg } from "@/public";
 import Image from "next/image";
 
 export default async function Home() {
+  const resume =
+    "https://docs.google.com/document/d/1Fg8ctOZ_aGLlD5GHhYFTP6ikRVHWGAuTbjh25sMtVjw/edit?usp=sharing";
+
   return (
     <>
       {/* Desktop */}
@@ -29,7 +32,7 @@ export default async function Home() {
           <Button asChild className="w-[40%] bg-black dark:bg-white">
             <a
               className="text-[18px] font-semibold"
-              href="https://docs.google.com/document/d/17hnXQlquLbd3nxw-OYypnt2mgbeKa-g05_phfeFT9j4/edit?usp=sharing"
+              href={resume}
               target="_blank"
               referrerPolicy="no-referrer"
             >
@@ -43,7 +46,7 @@ export default async function Home() {
 
       {/* Mobile/Tablet */}
       <div className="xl:hidden">
-        <div className="flex flex-col justify-center px-5 gap-5 text-center md:w-[600px]">
+        <div className="flex flex-col mt-10 justify-center px-5 gap-5 text-center md:w-[600px]">
           <div>
             <h1 className="text-3xl leading-tight font-semibold">
               <span className="text-muted-foreground">Hey there, I'm</span>{" "}
@@ -66,7 +69,7 @@ export default async function Home() {
             <Button asChild className="bg-black dark:bg-white">
               <a
                 className="text-[18px] font-semibold"
-                href="https://docs.google.com/document/d/17hnXQlquLbd3nxw-OYypnt2mgbeKa-g05_phfeFT9j4/edit?usp=sharing"
+                href={resume}
                 target="_blank"
                 referrerPolicy="no-referrer"
               >
