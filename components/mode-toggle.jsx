@@ -15,7 +15,7 @@ export function ModeToggle() {
     <Button
       onClick={toggleTheme}
       variant="ghost"
-      className="w-[50px] h-[50px] p-5 rounded-full shadow-lg border"
+      className="w-[44px] h-[44px] p-5 rounded-full shadow-lg border"
       aria-label="Toggle theme"
     >
       {theme === "dark" ? (
