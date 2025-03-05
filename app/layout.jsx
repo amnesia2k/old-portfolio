@@ -42,7 +42,7 @@ export default function RootLayout({ children }) {
               <SideMenu />
             </div>
 
-            <div className="flex-grow pl-[90px]">{children}</div>
+            <div className="grow pl-[90px]">{children}</div>
 
             <div className="pr-[60px]">
               <Toggles />

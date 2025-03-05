@@ -71,8 +71,9 @@ export default async function ProjectsPage() {
             .map((item) => (
               <Card
                 key={item?.id}
-                className="rounded-lg shadow-md dark:shadow-[#181c14] p-0 hover:-translate-y-[10px] transition-all"
+                className="rounded-lg shadow-md dark:shadow-[#181c14] p-0 transition-all"
               >
+                {/* hover:-translate-y-[10px] - this was in the card className */}
                 <Image
                   src={item?.image}
                   alt={item?.title}
@@ -301,7 +302,7 @@ export default async function ProjectsPage() {
 //               src={urlFor(project?.image)}
 //               className="rounded-t-xl"
 //               alt=""
-//               effect="blur"
+//               effect="blur-sm"
 //             />
 //             <CardDescription className="text-black dark:text-white p-5 flex flex-col gap-[10px]">
 //               <h3 className="text-2xl font-bold">{project.title}</h3>

@@ -19,7 +19,7 @@ export default function SkillPage() {
           </p>
         </div>
 
-        <div className="flex justify-center items-center mt-[40px] lg:mt-[0] pb-5 w-[500px]">
+        <div className="flex justify-center items-center mt-[40px] lg:mt-0 pb-5 w-[500px]">
           <ul className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-2 gap-x-[24px] space-y-3">
             {technologies.map(({ id, label, icon, color }) => (
               <li

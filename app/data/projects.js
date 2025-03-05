@@ -66,7 +66,7 @@ export const projects = [
     id: 8,
     title: "Gamrzz",
     technologies: ["ReactJS", "TailwindCSS", "Supabase"],
-    link: "https://gamrzz.vercell.app",
+    link: "https://gamrzz.vercel.app",
     github: "https://github.com/amnesia2k/gamrzz",
     image: "/projects/gamrzz.png",
   },
