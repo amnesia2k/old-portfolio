@@ -37,7 +37,7 @@ export default async function ProjectsPage() {
   return (
     <>
       {/* Desktop */}
-      <div className="hidden xl:flex items-center justify-center gap-10">
+      <div className="hidden xl:flex items-center justify-center gap-10 custom-scroll">
         <div className="flex flex-col h-screen justify-center gap-5 w-[500px]">
           <div>
             <h1 className="text-5xl leading-tight font-semibold">
