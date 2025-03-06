@@ -3,7 +3,7 @@ import SocialsButton from "./social-button";
 
 const Toggles = () => {
   return (
-    <div className="pr-[20px] relative h-screen">
+    <div className="relative h-screen">
       <div className="absolute top-5">
         <ModeToggle />
       </div>
