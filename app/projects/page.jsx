@@ -2,26 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardDescription } from "@/components/ui/card";
 import { Github, Link } from "lucide-react";
 import Image from "next/image";
-import { cache } from "react";
-
-const getProjects = cache(async () => {
-  const baseUrl =
-    process.env.NODE_ENV === "production"
-      ? process.env.URL
-      : process.env.NEXT_PUBLIC_BASE_URL; // Local dev URL from Next.js
-
-  // ? `https://${process.env.URL}` // Netlify URL or production API URL
-  if (!baseUrl) {
-    throw new Error("Base URL is not set");
-  }
-
-  const res = await fetch(`${baseUrl}/api/projects`, { cache: "no-store" });
-  if (!res.ok) {
-    throw new Error(`Failed to fetch projects from ${baseUrl}`);
-  }
-  // console.log("Fetching fresh projects:", res);
-  return res.json();
-});
+import { getProjects } from "../utils/getProjects";
 
 export default async function ProjectsPage() {
   let projects;
