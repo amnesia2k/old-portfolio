@@ -9,7 +9,7 @@ export default async function ProjectsPage() {
 
   try {
     projects = await getProjects();
-    // console.log(projects);
+    console.log(projects);
   } catch (error) {
     console.error("Error fetching projects:", error);
     projects = []; // Default to an empty array if fetching fails
