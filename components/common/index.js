@@ -16,7 +16,7 @@ import { IoLogoHtml5 } from "react-icons/io";
 import { ImGit } from "react-icons/im";
 import { TbBrandNextjs } from "react-icons/tb";
 import { SiTypescript, SiTailwindcss } from "react-icons/si";
-import { FaReact, FaInstagram } from "react-icons/fa";
+import { FaReact, FaInstagram, FaWhatsapp } from "react-icons/fa";
 import { DiCss3Full, DiJavascript1 } from "react-icons/di";
 import { FiGithub } from "react-icons/fi";
 import { RiTwitterXFill } from "react-icons/ri";
@@ -128,24 +128,30 @@ export const SideBar = [
 export const socialLinks = [
   {
     id: 1,
+    icon: <FaWhatsapp />,
+    href: "https://wa.me/2347015189425?text=Hi%20Olatilewa,%20my%20name%20is%20",
+  },
+
+  {
+    id: 2,
     icon: <FiGithub />,
     href: "https://github.com/amnesia2k",
   },
 
   {
-    id: 2,
+    id: 3,
     icon: <RiTwitterXFill />,
     href: "https://x.com/@ola_the_dev",
   },
 
   {
-    id: 3,
+    id: 4,
     icon: <CiLinkedin />,
     href: "https://linkedin.com/in/olatilewaolatoye/",
   },
 
   {
-    id: 4,
+    id: 5,
     icon: <FaInstagram />,
     href: "https://instagram.com/ola_the_dev_",
   },
