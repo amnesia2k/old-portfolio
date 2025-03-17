@@ -1,83 +1,28 @@
-import { Button } from "@/components/ui/button";
-import { heroImg } from "@/public";
-import Image from "next/image";
+"use client";
 
-export default async function Home() {
-  const resume =
-    "https://docs.google.com/document/d/1Fg8ctOZ_aGLlD5GHhYFTP6ikRVHWGAuTbjh25sMtVjw/edit?usp=sharing";
+import LoadingScreen from "@/components/loading-screen";
+import MobileMenu from "@/components/mobile-menu";
+import Navbar from "@/components/navbar";
+import About from "@/components/sections/about";
+import Home from "@/components/sections/home";
+import React, { useState } from "react";
+
+export default function page() {
+  const [isLoaded, setIsLoaded] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   return (
     <>
-      {/* Desktop */}
-      <div className="hidden xl:flex items-center justify-center h-full gap-5 px-12">
-        <div className="flex flex-col h-screen justify-center gap-5 w-[600px]">
-          <div>
-            <h1 className="text-[50px] leading-tight font-semibold">
-              <span className="text-muted-foreground">Hey there, I'm</span>{" "}
-              <br />
-              Olatoye Olatilewa
-            </h1>
-          </div>
-
-          <p>
-            I am a frontend developer with expertise in creating responsive,
-            user-friendly, and visually engaging web applications using modern
-            technologies. I am passionate about delivering seamless user
-            experiences through clean code, intuitive design, and innovative
-            solutions. Driven by a commitment to tackling challenges, I aim to
-            create impactful solutions that align with user needs and company
-            goals.
-          </p>
-
-          <Button asChild className="w-[40%] bg-black dark:bg-white">
-            <a
-              className="text-[18px] font-semibold"
-              href={resume}
-              target="_blank"
-              referrerPolicy="no-referrer"
-            >
-              View My Resumé
-            </a>
-          </Button>
-        </div>
-
-        <Image src={heroImg} alt="hero_img" width={400} height={400} />
-      </div>
-
-      {/* Mobile/Tablet */}
-      <div className="xl:hidden">
-        <div className="flex flex-col mt-10 justify-center px-5 gap-5 text-center md:w-[600px]">
-          <div>
-            <h1 className="text-3xl leading-tight font-semibold">
-              <span className="text-muted-foreground">Hey there, I'm</span>{" "}
-              <br />
-              Olatoye Olatilewa
-            </h1>
-          </div>
-
-          <p>
-            I am a frontend developer with expertise in creating responsive,
-            user-friendly, and visually engaging web applications using modern
-            technologies. I am passionate about delivering seamless user
-            experiences through clean code, intuitive design, and innovative
-            solutions. Driven by a commitment to tackling challenges, I aim to
-            create impactful solutions that align with user needs and company
-            goals.
-          </p>
-
-          <div className="flex justify-center">
-            <Button asChild className="bg-black dark:bg-white">
-              <a
-                className="text-[18px] font-semibold"
-                href={resume}
-                target="_blank"
-                referrerPolicy="no-referrer"
-              >
-                View My Resumé
-              </a>
-            </Button>
-          </div>
-        </div>
+      {!isLoaded && <LoadingScreen onComplete={() => setIsLoaded(true)} />}{" "}
+      <div
+        className={`min-h-screen transition-opacity duration-700 ${
+          isLoaded ? "opacity-100" : "opacity-0"
+        } bg-black text-gray-100`}
+      >
+        <Navbar menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
+        <MobileMenu menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
+        <Home />
+        <About />
       </div>
     </>
   );

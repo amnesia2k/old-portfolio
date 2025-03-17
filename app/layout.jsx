@@ -1,22 +1,11 @@
-import { Bricolage_Grotesque, Inconsolata } from "next/font/google";
 import "./globals.css";
-import SideMenu from "@/components/common/SideMenu";
-import { ThemeProvider } from "@/components/theme-provider";
-import Toggles from "@/components/Toggles";
+import { Space_Grotesk } from "next/font/google";
 import { Toaster } from "sonner";
-import TopBar from "@/components/common/TopBar";
-import SocialsButton from "@/components/social-button";
-import Footer from "@/components/common/Footer";
 
-const hostGrotesk = Bricolage_Grotesque({
+const spaceGrotesk = Space_Grotesk({
   weight: "400",
   subsets: ["latin"],
 });
-
-// const hostGrotesk = Inconsolata({
-//   weight: "400",
-//   subsets: ["latin"],
-// });
 
 export const metadata = {
   title: "Olatilewa | Portfolio",
@@ -29,43 +18,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${hostGrotesk.className} antialiased`}>
+      <body className={`${spaceGrotesk.className} antialiased`}>
         <Toaster richColors position="top-right" />
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange
-        >
-          <main className="hidden xl:flex items-center justify-center">
-            <div>
-              <SideMenu />
-            </div>
-
-            <div className="grow pl-[90px]">{children}</div>
-
-            <div className="pr-[60px]">
-              <Toggles />
-            </div>
-          </main>
-
-          {/* Phone/Tablet layout */}
-          <main className="xl:hidden">
-            <div>
-              <TopBar />
-            </div>
-
-            <div className="flex items-center justify-center">{children}</div>
-
-            <div className="absolute -bottom-10 -right-10 z-50">
-              <SocialsButton />
-            </div>
-
-            <div>
-              <Footer />
-            </div>
-          </main>
-        </ThemeProvider>
+        <main>{children}</main>
       </body>
     </html>
   );
