@@ -45,7 +45,7 @@ const homeBtn = [
     link: "Contact Me",
     href: "contact",
     classes:
-      "border border-bg-blue-500/50 text-blue-500 transition-all duration-100 hover:shadow-[0_0_15px_rgba(59, 130, 246, 0.2)] hover:bg-blue-500/10",
+      "border border-blue-500/50 text-blue-500 transition-all duration-100 hover:shadow-[0_0_15px_rgba(59, 130, 246, 0.2)] hover:bg-blue-500/10",
   },
 ];
 

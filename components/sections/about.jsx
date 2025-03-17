@@ -1,5 +1,5 @@
 import React from "react";
-import { technologies } from "..";
+import { technologies } from "../constants/constants";
 import Image from "next/image";
 
 export default function About() {

@@ -1,7 +1,7 @@
 import { AlignRight } from "lucide-react";
 import Link from "next/link";
 import React, { useEffect } from "react";
-import { navLinks } from ".";
+import { navLinks } from "./constants/constants";
 
 export default function Navbar({ menuOpen, setMenuOpen }) {
   useEffect(() => {

@@ -1,6 +1,6 @@
 import { X } from "lucide-react";
 import React from "react";
-import { navLinks } from ".";
+import { navLinks } from "./constants/constants";
 
 export default function MobileMenu({ menuOpen, setMenuOpen }) {
   return (

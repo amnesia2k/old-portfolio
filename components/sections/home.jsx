@@ -1,5 +1,5 @@
 import React from "react";
-import { homeBtn } from "..";
+import { homeBtn } from "../constants/constants";
 
 export default function Home() {
   return (
