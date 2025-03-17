@@ -20,7 +20,7 @@ export default function MobileMenu({ menuOpen, setMenuOpen }) {
       </button>
 
       <>
-        {navLinks.map((item) => (
+        {navLinks?.map((item) => (
           <a
             key={item?.id}
             href={`#${item?.href}`}

@@ -27,7 +27,7 @@ export default function Navbar({ menuOpen, setMenuOpen }) {
           </div>
 
           <div className="hidden md:flex items-center space-x-8">
-            {navLinks.map((item) => (
+            {navLinks?.map((item) => (
               <a
                 key={item?.id}
                 href={`#${item?.href}`}

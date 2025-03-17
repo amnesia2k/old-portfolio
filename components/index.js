@@ -5,7 +5,7 @@ import { SiTypescript, SiTailwindcss } from "react-icons/si";
 import { FaReact } from "react-icons/fa";
 import { DiCss3Full, DiJavascript1 } from "react-icons/di";
 
-export const navLinks = [
+const navLinks = [
   {
     id: 1,
     link: "Home",
@@ -31,7 +31,7 @@ export const navLinks = [
   },
 ];
 
-export const homeBtn = [
+const homeBtn = [
   {
     id: 1,
     link: "View Projects",
@@ -49,7 +49,7 @@ export const homeBtn = [
   },
 ];
 
-export const technologies = [
+const technologies = [
   {
     id: 1,
     label: "HTML",
@@ -112,3 +112,5 @@ export const technologies = [
     color: "#60DAFB",
   },
 ];
+
+export { homeBtn, navLinks, technologies };
