@@ -113,4 +113,44 @@ const technologies = [
   },
 ];
 
-export { homeBtn, navLinks, technologies };
+const education = {
+  title: "Education",
+  details: [
+    {
+      id: 1,
+      deg: "OND in Computer Engineering",
+      inst: "Yaba College of Tech. (2018 - 2018)",
+    },
+
+    {
+      id: 2,
+      deg: "Frontend Development Certification",
+      inst: "KodeCamp (2024)",
+    },
+
+    {
+      id: 3,
+      deg: "Frontend Development Certification",
+      inst: "ALX Africa (2024 - 2025)",
+    },
+  ],
+};
+
+const experience = {
+  title: "Work Experience",
+  details: [
+    {
+      id: 1,
+      comp: "Administrative Assistant at WSTM, Lagos (2023 - Present)",
+      desc: "Worked with the Accounting Department and developed an efficient method to streamline jobs.",
+    },
+
+    {
+      id: 2,
+      comp: "Intern at HNG Africa (2025)",
+      desc: "Built micro frontend projects while learning advanced concepts and standard practices.",
+    },
+  ],
+};
+
+export { homeBtn, navLinks, technologies, education, experience };

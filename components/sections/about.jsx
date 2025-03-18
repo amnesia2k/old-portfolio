@@ -1,5 +1,5 @@
 import React from "react";
-import { technologies } from "../constants/constants";
+import { education, experience, technologies } from "../constants/constants";
 import Image from "next/image";
 
 export default function About() {
@@ -16,17 +16,18 @@ export default function About() {
         <div className="rounded-xl p-8 border-white/10 border">
           <p className="text-gray-300 mb-6">
             Passionate Developer with expertise in building scalable and
-            innovative Web solutions
+            innovative Web solutions with modern tech stacks
           </p>
 
-          <div className="rounded-xl hover:-translate-y-1 transition-all">
+          {/* My Skills */}
+          <div>
             <h3 className="text-xl font-bold mb-4">My Skills</h3>
 
             <div className="flex flex-wrap gap-3">
               {technologies.map(({ id, label, icon, color }) => (
                 <div
                   key={id}
-                  className="border border-blue-500/50 text-blue-500 p-3 rounded text-[15px] hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,2246,0.2)] transition"
+                  className="border border-blue-500/50 text-blue-500 p-3 rounded text-[15px] hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,2246,0.2)] hover:-translate-y-1 transition-all cursor-help"
                 >
                   <div className="flex gap-[10px] justify-center items-center">
                     <span className="w-[25px] h-[25px] flex items-center">
@@ -43,7 +44,34 @@ export default function About() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-          <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 transition-all"></div>
+          {/* Education */}
+          <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 transition-all">
+            <h3 className="text-xl font-bold mb-4">{education.title}</h3>
+
+            <ul className="list-disc list-inside text-gray-300 space-y-2">
+              {education.details.map((deet) => (
+                <li key={deet?.id}>
+                  <strong>{deet?.deg}</strong> - {deet?.inst}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Work Experience */}
+          <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 transition-all">
+            <h3 className="text-xl font-bold mb-4">{experience.title}</h3>
+
+            <div className="space-y-4">
+              {experience.details.map((exp) => (
+                <div key={exp.id}>
+                  <div>
+                    <h4 className="font-semibold">{exp.comp}</h4>
+                    <p>{exp.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>

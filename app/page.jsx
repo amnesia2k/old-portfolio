@@ -5,6 +5,7 @@ import MobileMenu from "@/components/mobile-menu";
 import Navbar from "@/components/navbar";
 import About from "@/components/sections/about";
 import Home from "@/components/sections/home";
+import Projects from "@/components/sections/projects";
 import React, { useState } from "react";
 
 export default function page() {
@@ -23,6 +24,7 @@ export default function page() {
         <MobileMenu menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
         <Home />
         <About />
+        <Projects />
       </div>
     </>
   );

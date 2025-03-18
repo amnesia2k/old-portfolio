@@ -1,6 +1,4 @@
-const { cache } = require("react");
-
-export const getProjects = cache(async () => {
+export const getProjects = async () => {
   const baseUrl =
     process.env.NODE_ENV === "production"
       ? process.env.URL
@@ -11,10 +9,10 @@ export const getProjects = cache(async () => {
     throw new Error("Base URL is not set");
   }
 
-  const res = await fetch(`${baseUrl}/api/projects`, { cache: "no-store" });
+  const res = await fetch(`${baseUrl}/api/projects`);
   if (!res.ok) {
     throw new Error(`Failed to fetch projects from ${baseUrl}`);
   }
   // console.log("Fetching fresh projects:", res);
   return res.json();
-});
+};

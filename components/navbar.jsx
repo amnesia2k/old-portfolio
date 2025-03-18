@@ -2,6 +2,7 @@ import { AlignRight } from "lucide-react";
 import Link from "next/link";
 import React, { useEffect } from "react";
 import { navLinks } from "./constants/constants";
+import { X } from "lucide-react";
 
 export default function Navbar({ menuOpen, setMenuOpen }) {
   useEffect(() => {
@@ -18,12 +19,18 @@ export default function Navbar({ menuOpen, setMenuOpen }) {
 
           {/* Mobile Menu Icon */}
           <div
-            className={`w-7 h-7 relative cursor-pointer z-40 md:hidden ${
-              menuOpen ? "hidden" : ""
-            }`}
+            className={`w-7 h-7 relative cursor-pointer z-40 md:hidden`}
             onClick={() => setMenuOpen((prev) => !prev)}
           >
-            <AlignRight />
+            {menuOpen ? (
+              <>
+                <X />
+              </>
+            ) : (
+              <>
+                <AlignRight />
+              </>
+            )}
           </div>
 
           <div className="hidden md:flex items-center space-x-8">

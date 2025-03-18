@@ -5,19 +5,19 @@ import { navLinks } from "./constants/constants";
 export default function MobileMenu({ menuOpen, setMenuOpen }) {
   return (
     <div
-      className={`fixed top-o left-0 w-full bg-[rgba(10, 10, 10, 0.8)] z-40 flex flex-col items-center justify-center transition-all duration-300 ease-in-out ${
+      className={`fixed top-o left-0 w-full bg-black/90 z-40 flex flex-col items-center justify-center transition-all duration-400 ease-in-out ${
         menuOpen
-          ? "h-screen opacity-100 pointer-events-auto"
+          ? "h-full opacity-100 pointer-events-auto"
           : "h-0 opacity-0 pointer-events-none"
       }`}
     >
-      <button
+      {/* <button
         onClick={() => setMenuOpen(false)}
         className="absolute top-5 right-5 text-white text-3xl focus:outline-none cursor-pointer"
         aria-label="Close Menu"
       >
         <X />
-      </button>
+      </button> */}
 
       <>
         {navLinks?.map((item) => (
