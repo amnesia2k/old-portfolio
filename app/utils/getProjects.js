@@ -2,22 +2,17 @@ export const getProjects = async () => {
   const baseUrl =
     process.env.NODE_ENV === "production"
       ? process.env.URL
-      : process.env.NEXT_PUBLIC_BASE_URL;
+      : process.env.NEXT_PUBLIC_BASE_URL; // Local dev URL from Next.js
 
-  console.log("Base URL:", baseUrl);
-
+  // ? `https://${process.env.URL}` // Netlify URL or production API URL
   if (!baseUrl) {
     throw new Error("Base URL is not set");
   }
 
-  try {
-    const res = await fetch(`${baseUrl}/api/projects`, { cache: "no-store" });
-    console.log("Response status:", res.status);
-    const data = await res.json();
-    console.log("Fetched projects:", data);
-    return data;
-  } catch (error) {
-    console.error("Error fetching projects:", error);
-    throw error;
+  const res = await fetch(`${baseUrl}/api/projects`, { cache: "no-store" });
+  if (!res.ok) {
+    throw new Error(`Failed to fetch projects from ${baseUrl}`);
   }
+  // console.log("Fetching fresh projects:", res);
+  return res.json();
 };
