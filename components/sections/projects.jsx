@@ -6,7 +6,11 @@ import Image from "next/image";
 import { Github, Link } from "lucide-react";
 
 export default function Projects() {
-  const { data, isLoading, error } = useQuery({
+  const {
+    data = [],
+    isLoading,
+    error,
+  } = useQuery({
     queryKey: ["projects"],
     queryFn: getProjects,
     staleTime: 10000,
