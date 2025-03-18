@@ -1,4 +1,6 @@
-export const getProjects = async () => {
+const { cache } = require("react");
+
+export const getProjects = cache(async () => {
   const baseUrl =
     process.env.NODE_ENV === "production"
       ? process.env.URL
@@ -15,4 +17,4 @@ export const getProjects = async () => {
   }
   // console.log("Fetching fresh projects:", res);
   return res.json();
-};
+});
