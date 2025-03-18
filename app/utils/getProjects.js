@@ -9,7 +9,7 @@ export const getProjects = async () => {
     throw new Error("Base URL is not set");
   }
 
-  const res = await fetch(`${baseUrl}/api/projects`);
+  const res = await fetch(`${baseUrl}/api/projects`, { cache: "no-store" });
   if (!res.ok) {
     throw new Error(`Failed to fetch projects from ${baseUrl}`);
   }
