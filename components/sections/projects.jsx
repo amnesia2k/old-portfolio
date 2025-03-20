@@ -3,6 +3,7 @@ import { Card, CardDescription } from "../ui/card";
 import Image from "next/image";
 import { Github, Link } from "lucide-react";
 import { projects } from "@/app/data/projects";
+import RevealOnScroll from "../reveal-on-scroll";
 
 export default function Projects() {
   // const { data, isLoading, error } = useQuery({
@@ -19,8 +20,9 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="min-h-screen flex items-center justify-center py-20"
+      className="min-h-screen flex items-center justify-center pt-20"
     >
+      {" "}
       <div className="max-w-5xl mx-auto px-4">
         <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center">
           My Projects

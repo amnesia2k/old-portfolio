@@ -1,12 +1,13 @@
 import React from "react";
 import { education, experience, technologies } from "../constants/constants";
 import Image from "next/image";
+import RevealOnScroll from "../reveal-on-scroll";
 
 export default function About() {
   return (
     <section
       id="about"
-      className="min-h-screen flex items-center justify-center py-20"
+      className="min-h-screen flex items-center justify-center pt-20 md:pt-0 lg:pt-20"
     >
       <div className="max-3xl mx-auto px-4">
         <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center">
@@ -27,7 +28,7 @@ export default function About() {
               {technologies.map(({ id, label, icon, color }) => (
                 <div
                   key={id}
-                  className="border border-blue-500/50 text-blue-500 p-3 rounded text-[15px] hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,2246,0.2)] hover:-translate-y-1 transition-all cursor-help"
+                  className="border border-blue-500/50 text-blue-500 py-3 px-1 md:px-3 rounded text-[15px] hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,2246,0.2)] hover:-translate-y-1 transition-all cursor-help"
                 >
                   <div className="flex gap-[10px] justify-center items-center">
                     <span className="w-[25px] h-[25px] flex items-center">
