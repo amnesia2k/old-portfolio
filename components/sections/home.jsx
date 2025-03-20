@@ -1,11 +1,12 @@
 import React from "react";
 import { homeBtn } from "../constants/constants";
+import RevealOnScroll from "../reveal-on-scroll";
 
 export default function Home() {
   return (
     <section
       id="#"
-      className="min-h-screen flex items-center justify-center mt-13 lg:mt-5 relative"
+      className="min-h-screen flex items-center justify-center mt-20 md:mt-0 lg:mt-5 relative"
     >
       <div className="text-center z-10 px-4">
         <h1 className="text-5xl md:text-7xl font-bold bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent">
@@ -26,7 +27,7 @@ export default function Home() {
             <a
               key={item.id}
               href={`#${item.href}`}
-              className={`${item.classes} py-3 px-6 rounded font-medium hover:-translate-y-0.5`}
+              className={`${item.classes} py-3 px-5 rounded font-medium hover:-translate-y-0.5`}
             >
               {item.link}
             </a>
