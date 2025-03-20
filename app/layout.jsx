@@ -22,13 +22,47 @@ export const metadata = {
   title: "Olatilewa | Portfolio",
   description:
     "This is my personal portfolio, showcasing my projects and skills.",
-  keywords: "Olatilewa, portfolio, web development, frontend, React, Next.js",
+  keywords: [
+    "Olatilewa",
+    "portfolio",
+    "web development",
+    "frontend",
+    "React",
+    "Next.js",
+  ],
   author: "Olatilewa",
+  openGraph: {
+    title: "Olatilewa | Portfolio",
+    description:
+      "This is my personal portfolio, showcasing my projects and skills.",
+    images: "/app/favicon.ico",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Olatilewa | Portfolio",
+    description:
+      "This is my personal portfolio, showcasing my projects and skills.",
+    images: "/app/favicon.ico",
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Person",
+            name: "Olatilewa Olatoye",
+            url: "https://olatilewa.dev",
+            jobTitle: "Web Developer",
+            description:
+              "This is my personal portfolio, showcasing my projects and skills.",
+            image: "https://olatilewa.dev/app/favicon.ico",
+          })}
+        </script>
+      </head>
       <body className={`${hostGrotesk.className} antialiased`}>
         <Toaster richColors position="top-right" />
         <ThemeProvider
