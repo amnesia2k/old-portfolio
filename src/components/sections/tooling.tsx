@@ -15,7 +15,6 @@ import {
   SiDocker,
   SiReactrouter,
   SiLinux,
-  SiFedora,
 } from "react-icons/si";
 
 const techCategories = {
@@ -36,7 +35,7 @@ const techCategories = {
     { name: "TypeScript", icon: <SiTypescript color="#3178C6" /> },
     { name: "Git", icon: <SiGit color="#F05032" /> },
     { name: "Docker", icon: <SiDocker color="#2496ED" /> },
-    { name: "Fedora Linux", icon: <SiFedora color="#ff0000" /> },
+    { name: "Linux", icon: <SiLinux color="#000000" /> },
   ],
 };
 
@@ -74,9 +73,15 @@ export default function Tooling() {
 
         <Tabs defaultValue="frontend" className="w-full">
           <TabsList className="grid w-full grid-cols-3">
-            <TabsTrigger value="frontend">Client</TabsTrigger>
-            <TabsTrigger value="backend">Server</TabsTrigger>
-            <TabsTrigger value="infra">Core</TabsTrigger>
+            <TabsTrigger value="frontend" className="cursor-pointer">
+              Client
+            </TabsTrigger>
+            <TabsTrigger value="backend" className="cursor-pointer">
+              Server
+            </TabsTrigger>
+            <TabsTrigger value="core" className="cursor-pointer">
+              Core
+            </TabsTrigger>
           </TabsList>
 
           <TabsContent value="frontend">
@@ -85,7 +90,7 @@ export default function Tooling() {
           <TabsContent value="backend">
             <TechGrid tools={techCategories.backend} />
           </TabsContent>
-          <TabsContent value="infra">
+          <TabsContent value="core">
             <TechGrid tools={techCategories.tools} />
           </TabsContent>
         </Tabs>
