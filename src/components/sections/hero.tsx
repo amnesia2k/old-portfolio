@@ -32,9 +32,10 @@ export default function Hero() {
               <span className="">Developer</span>
             </h1>
           </div>
-          <p className="max-w-lg text-lg">
-            I&#39;m a passionate fullstack developer who loves creating
-            beautiful, functional web experiences that make a difference.
+          <p className="max-w-lg lg:text-lg">
+            I build server and client-side experiences that feel good to use and
+            even better to maintain, with clean code, clear structure, and
+            minimal guesswork.
           </p>
           <Button asChild className="rounded-full px-8! py-5! text-lg">
             <a href="mailto:tilewaolatoye17@gmail.com">

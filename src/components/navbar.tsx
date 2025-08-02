@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 "use client";
 
 import React, { useState } from "react";
@@ -45,7 +46,7 @@ export default function Navbar() {
         <div className="bg-background/80 dark:bg-background/80 w-full rounded-full border border-gray-200 px-10 py-4 shadow-lg backdrop-blur-xl dark:border-gray-800">
           <div className="flex items-center justify-between">
             <Link href="/" className="text-primary text-xl font-bold">
-              Olatilewa
+              <img src="/logo.png" alt="logo" className="h-auto w-[140px]" />
             </Link>
             <div className="flex space-x-10">
               {navLinks.map((link) => (
@@ -76,7 +77,7 @@ export default function Navbar() {
       <nav className="bg-background/80 dark:bg-background/80 fixed top-0 right-0 left-0 z-50 border-b border-gray-200 backdrop-blur-xl lg:hidden dark:border-gray-800">
         <div className="flex items-center justify-between px-5 py-4">
           <Link href="/" className="text-primary text-xl font-bold">
-            Olatilewa
+            <img src="/logo.png" alt="logo" className="h-auto w-[110px]" />
           </Link>
           <div className="flex items-center space-x-4">
             <ModeToggle />
