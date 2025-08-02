@@ -1,0 +1,53 @@
+import React from "react";
+import { Button } from "./ui/button";
+import { Github, Linkedin, Mail, Twitter } from "lucide-react";
+
+export default function Footer() {
+  return (
+    <footer className="border-t border-gray-200 px-6 py-12 dark:border-gray-800">
+      <div className="mx-auto max-w-7xl">
+        <div className="mb-8 text-center">
+          <h4 className="mb-4 text-xl font-semibold">Connect with Me</h4>
+          <div className="flex justify-center gap-6">
+            <Button
+              variant="outline"
+              size="sm"
+              className="h-12 w-12 rounded-full bg-transparent p-0"
+            >
+              <Github className="h-5 w-5" />
+            </Button>
+            <Button
+              variant="outline"
+              size="sm"
+              className="h-12 w-12 rounded-full bg-transparent p-0"
+            >
+              <Linkedin className="h-5 w-5" />
+            </Button>
+            <Button
+              variant="outline"
+              size="sm"
+              className="h-12 w-12 rounded-full bg-transparent p-0"
+            >
+              <Twitter className="h-5 w-5" />
+            </Button>
+            <Button
+              variant="outline"
+              size="sm"
+              className="h-12 w-12 rounded-full bg-transparent p-0"
+            >
+              <Mail className="h-5 w-5" />
+            </Button>
+          </div>
+        </div>
+        <div className="space-y-2 text-center">
+          <p className="text-gray-600 dark:text-gray-400">
+            Built with ❤️ by Olatilewa
+          </p>
+          <p className="text-sm text-gray-500 dark:text-gray-500">
+            © 2025 Olatilewa. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
