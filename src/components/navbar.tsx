@@ -4,44 +4,38 @@ import React, { useState } from "react";
 import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import { ModeToggle } from "./mode-toggle";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 
 const navLinks = [
-  {
-    id: 1,
-    name: "Home",
-    path: "/",
-  },
-
-  {
-    id: 2,
-    name: "Work",
-    path: "/work",
-  },
-
-  {
-    id: 3,
-    name: "Featured",
-    path: "#projects",
-  },
-
-  {
-    id: 4,
-    name: "Contact",
-    path: "mailto:tilewaolatoye17@gmail.com",
-  },
+  { id: 1, name: "Home", path: "/" },
+  { id: 2, name: "Work", path: "/work" },
+  // We'll handle Featured separately because of scroll logic
+  { id: 4, name: "Contact", path: "mailto:tilewaolatoye17@gmail.com" },
 ];
 
 export default function Navbar() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const pathname = usePathname();
+  const router = useRouter();
 
-  const toggleSidebar = () => {
-    setIsSidebarOpen(!isSidebarOpen);
-  };
+  const toggleSidebar = () => setIsSidebarOpen((prev) => !prev);
+  const closeSidebar = () => setIsSidebarOpen(false);
 
-  const closeSidebar = () => {
-    setIsSidebarOpen(false);
+  // Custom handler for Featured nav
+  const handleFeaturedClick = (e: React.MouseEvent) => {
+    e.preventDefault();
+    closeSidebar();
+
+    if (pathname === "/") {
+      // Already on home, just scroll smoothly
+      const element = document.getElementById("projects");
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
+    } else {
+      // Navigate to home with hash, will scroll on mount
+      router.push("/#projects");
+    }
   };
 
   return (
@@ -65,6 +59,13 @@ export default function Navbar() {
                   {link.name}
                 </Link>
               ))}
+              <a
+                href="#projects"
+                onClick={handleFeaturedClick}
+                className="hover:text-primary text-sm font-medium transition-colors"
+              >
+                Featured
+              </a>
             </div>
             <ModeToggle />
           </div>
@@ -98,7 +99,7 @@ export default function Navbar() {
         <div
           className="fixed inset-0 z-40 bg-black/50 lg:hidden"
           onClick={closeSidebar}
-        ></div>
+        />
       )}
 
       {/* Mobile Sidebar Slide-In */}
@@ -125,6 +126,14 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
+          {/* Featured Link */}
+          <a
+            href="#projects"
+            onClick={handleFeaturedClick}
+            className="hover:text-primary text-sm font-medium transition-colors"
+          >
+            Featured
+          </a>
         </div>
       </div>
     </>
