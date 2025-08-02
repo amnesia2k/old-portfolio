@@ -80,6 +80,7 @@ export default function WorkPage() {
                           src={project.image || "/placeholder.svg"}
                           alt={project.title}
                           fill
+                          unoptimized
                           className="object-cover transition-transform duration-300 group-hover:scale-105"
                         />
                         <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/20" />
@@ -147,10 +148,10 @@ export default function WorkPage() {
 
       <div className="bg-gradient-to-br from-blue-50 to-blue-100 px-6 py-20 dark:from-blue-900/20 dark:to-blue-800/20">
         <div className="mx-auto max-w-4xl text-center">
-          <h2 className="mb-4 text-3xl font-bold lg:text-4xl">
+          <h2 className="mb-4 text-2xl font-bold lg:text-3xl">
             Like What You See?
           </h2>
-          <p className="mb-8 text-xl">
+          <p className="mb-8 lg:text-xl">
             Let&apos;s work together to bring your ideas to life
           </p>
           <Button asChild className="rounded-full px-8! py-5! text-lg">

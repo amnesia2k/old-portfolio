@@ -67,6 +67,7 @@ export default function Featured() {
                       src={project?.image ?? "/placeholder.svg"}
                       alt={project?.title ?? "Project"}
                       fill
+                      unoptimized
                       className="object-cover"
                     />
                   )}
