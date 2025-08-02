@@ -144,7 +144,7 @@ export const projects = [
     id: 12,
     title: "Crediscript",
     description:
-      "A web platform for a professional academic writing agency. It connects students and researchers with an expert writer, offering services like essay help, and thesis assistance.",
+      "A web platform for a professional academic writing agency. Students and researchers connect with an expert writer.",
     technologies: ["React Router", "Express.js", "MongoDB"],
     category: "Fullstack",
     link: "https://crediscript.vercel.app",
