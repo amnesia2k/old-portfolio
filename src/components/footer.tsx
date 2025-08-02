@@ -1,7 +1,6 @@
 import React from "react";
 import { Button } from "./ui/button";
-import { Github, Linkedin, Mail, Twitter } from "lucide-react";
-import { SiX } from "react-icons/si";
+import { SiGithub, SiGmail, SiLinkedin, SiX } from "react-icons/si";
 
 export default function Footer() {
   return (
@@ -21,7 +20,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noreferrer"
               >
-                <Github className="h-5 w-5" />
+                <SiGithub className="h-5 w-5" />
               </a>
             </Button>
             <Button
@@ -35,7 +34,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noreferrer"
               >
-                <Linkedin className="h-5 w-5" />
+                <SiLinkedin className="h-5 w-5" />
               </a>
             </Button>
             <Button
@@ -63,7 +62,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noreferrer"
               >
-                <Mail className="h-5 w-5" />
+                <SiGmail className="h-5 w-5" />
               </a>
             </Button>
           </div>
