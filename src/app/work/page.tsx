@@ -17,7 +17,8 @@ export default function WorkPage() {
     const fetchAllProjects = async () => {
       try {
         const data = await getProjects();
-        setAllProjects(data);
+        const sorted = data.sort((a, b) => Number(b.id) - Number(a.id));
+        setAllProjects(sorted);
       } catch (err) {
         console.error("Failed to fetch projects:", err);
       } finally {
