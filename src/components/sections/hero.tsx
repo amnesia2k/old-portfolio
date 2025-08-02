@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import { ExternalLink } from "lucide-react";
 import Image from "next/image";
 import { getProjects, type Project } from "@/lib/getProjects";
+import { Button } from "../ui/button";
 
 export default function Hero() {
   const [projects, setProjects] = useState<Project[] | null>(null);
@@ -35,12 +36,11 @@ export default function Hero() {
             I&#39;m a passionate fullstack developer who loves creating
             beautiful, functional web experiences that make a difference.
           </p>
-          <a
-            href="mailto:tilewaolatoye17@gmail.com"
-            className="bg-primary hover:bg-primary/90 inline-flex items-center rounded-4xl px-7 py-4 text-white"
-          >
-            Let&#39;s Talk <ExternalLink className="ml-2 h-5 w-5" />
-          </a>
+          <Button asChild className="rounded-full px-8! py-5! text-lg">
+            <a href="mailto:tilewaolatoye17@gmail.com">
+              Let&#39;s Talk <ExternalLink className="ml-2 h-5 w-5" />
+            </a>
+          </Button>
         </div>
 
         <div className="relative">

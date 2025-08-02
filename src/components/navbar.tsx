@@ -33,7 +33,7 @@ const navLinks = [
 ];
 
 export default function Navbar() {
-  const [isSidebarOpen, setIsSidebarOpen] = useState(false); // State for sidebar open/close
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const pathname = usePathname();
 
   const toggleSidebar = () => {
@@ -48,9 +48,9 @@ export default function Navbar() {
     <>
       {/* Desktop Floating Navbar */}
       <nav className="fixed top-6 left-1/2 z-50 hidden w-[850px] -translate-x-1/2 transform lg:block">
-        <div className="bg-background w-full rounded-full border border-gray-200 px-10 py-4 shadow-lg backdrop-blur-md dark:border-gray-800">
+        <div className="bg-background/80 dark:bg-background/80 w-full rounded-full border border-gray-200 px-10 py-4 shadow-lg backdrop-blur-xl dark:border-gray-800">
           <div className="flex items-center justify-between">
-            <Link href="/" className="text-xl font-bold text-blue-600">
+            <Link href="/" className="text-primary text-xl font-bold">
               Olatilewa
             </Link>
             <div className="flex space-x-10">
@@ -58,8 +58,8 @@ export default function Navbar() {
                 <Link
                   key={link.id}
                   href={link.path}
-                  className={`text-sm font-medium transition-colors hover:text-blue-600 ${
-                    pathname === link.path ? "font-semibold text-blue-600" : ""
+                  className={`hover:text-primary text-sm font-medium transition-colors ${
+                    pathname === link.path ? "text-primary font-semibold" : ""
                   }`}
                 >
                   {link.name}
@@ -72,14 +72,17 @@ export default function Navbar() {
       </nav>
 
       {/* Mobile Sticky Navbar */}
-      <nav className="bg-background fixed top-0 right-0 left-0 z-50 border-b border-gray-200 backdrop-blur-md lg:hidden dark:border-gray-800">
+      <nav className="bg-background/80 dark:bg-background/80 fixed top-0 right-0 left-0 z-50 border-b border-gray-200 backdrop-blur-xl lg:hidden dark:border-gray-800">
         <div className="flex items-center justify-between px-5 py-4">
-          <Link href="/" className="text-xl font-bold text-blue-600">
+          <Link href="/" className="text-primary text-xl font-bold">
             Olatilewa
           </Link>
           <div className="flex items-center space-x-4">
             <ModeToggle />
-            <button onClick={toggleSidebar} className="focus:outline-none">
+            <button
+              onClick={toggleSidebar}
+              className="cursor-pointer focus:outline-none"
+            >
               {isSidebarOpen ? (
                 <X className="h-5 w-5" />
               ) : (
@@ -100,12 +103,12 @@ export default function Navbar() {
 
       {/* Mobile Sidebar Slide-In */}
       <div
-        className={`fixed top-0 right-0 z-50 h-full w-64 transform bg-white p-6 shadow-lg backdrop-blur-md transition-transform duration-300 ease-in-out lg:hidden dark:bg-black ${
+        className={`fixed top-0 right-0 z-50 h-full w-64 transform bg-white p-6 shadow-lg transition-transform duration-300 ease-in-out lg:hidden dark:bg-black ${
           isSidebarOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
         <div className="mb-8 flex justify-end">
-          <button onClick={closeSidebar}>
+          <button onClick={closeSidebar} className="cursor-pointer">
             <X className="h-6 w-6" />
           </button>
         </div>
@@ -115,8 +118,8 @@ export default function Navbar() {
               key={link.id}
               href={link.path}
               onClick={closeSidebar}
-              className={`text-base font-medium transition-colors hover:text-blue-600 ${
-                pathname === link.path ? "font-semibold text-blue-600" : ""
+              className={`hover:text-primary text-base font-medium transition-colors ${
+                pathname === link.path ? "text-primary font-semibold" : ""
               }`}
             >
               {link.name}

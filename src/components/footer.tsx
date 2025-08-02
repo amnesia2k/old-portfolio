@@ -10,32 +10,60 @@ export default function Footer() {
           <h4 className="mb-4 text-xl font-semibold">Connect with Me</h4>
           <div className="flex justify-center gap-6">
             <Button
+              asChild
               variant="outline"
               size="sm"
               className="h-12 w-12 rounded-full bg-transparent p-0"
             >
-              <Github className="h-5 w-5" />
+              <a
+                href="https://github.com/amnesia2k"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Github className="h-5 w-5" />
+              </a>
             </Button>
             <Button
+              asChild
               variant="outline"
               size="sm"
               className="h-12 w-12 rounded-full bg-transparent p-0"
             >
-              <Linkedin className="h-5 w-5" />
+              <a
+                href="https://www.linkedin.com/in/olatilewaolatoye"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Linkedin className="h-5 w-5" />
+              </a>
             </Button>
             <Button
+              asChild
               variant="outline"
               size="sm"
               className="h-12 w-12 rounded-full bg-transparent p-0"
             >
-              <Twitter className="h-5 w-5" />
+              <a
+                href="https://x.com/@olathedev_"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Twitter className="h-5 w-5" />
+              </a>
             </Button>
             <Button
+              asChild
               variant="outline"
               size="sm"
               className="h-12 w-12 rounded-full bg-transparent p-0"
             >
-              <Mail className="h-5 w-5" />
+              <a
+                href="mailto:tilewaolatoye17@gmail.com"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Mail className="h-5 w-5" />
+              </a>
             </Button>
           </div>
         </div>

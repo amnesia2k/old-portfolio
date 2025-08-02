@@ -44,7 +44,7 @@ export default function Featured() {
   const project = featuredProjects[currentProject];
 
   return (
-    <section className="px-6 py-20">
+    <div className="px-6 py-20">
       <div className="mx-auto max-w-7xl">
         <div className="mb-12 text-center">
           <h2 className="mb-4 text-3xl font-bold lg:text-4xl">
@@ -74,7 +74,8 @@ export default function Featured() {
                 <div className="flex flex-col justify-center p-4">
                   {loading ? (
                     <>
-                      <Skeleton className="mb-4 h-6 w-1/2" />
+                      <Skeleton className="mb-3 h-6 w-1/2" />
+                      <Skeleton className="mb-4 h-5 w-1" />
                       <div className="mb-6 flex flex-wrap gap-2">
                         {Array.from({ length: 3 }).map((_, index) => (
                           <Skeleton
@@ -90,9 +91,10 @@ export default function Featured() {
                     </>
                   ) : (
                     <>
-                      <h3 className="mb-4 text-2xl font-bold">
+                      <h3 className="mb-3 text-2xl font-bold">
                         {project?.title}
                       </h3>
+                      <p className="mb-4 italic">{project?.description}</p>
                       <div className="mb-6 flex flex-wrap gap-2">
                         {project?.technologies?.map((tech, index) => (
                           <Badge
@@ -183,6 +185,6 @@ export default function Featured() {
           )}
         </div>
       </div>
-    </section>
+    </div>
   );
 }

@@ -1,3 +1,4 @@
+import Contact from "@/components/sections/contact";
 import Featured from "@/components/sections/featured";
 import Hero from "@/components/sections/hero";
 import Quotes from "@/components/sections/quotes";
@@ -22,6 +23,10 @@ export default function HomePage() {
 
       <section>
         <Quotes />
+      </section>
+
+      <section>
+        <Contact />
       </section>
     </div>
   );
