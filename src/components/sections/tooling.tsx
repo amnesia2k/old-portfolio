@@ -15,6 +15,7 @@ import {
   SiDocker,
   SiReactrouter,
   SiLinux,
+  SiExpo,
 } from "react-icons/si";
 
 const techCategories = {
@@ -22,6 +23,8 @@ const techCategories = {
     { name: "React.js", icon: <SiReact color="#61DAFB" /> },
     { name: "Next.js", icon: <SiNextdotjs color="#000000" /> },
     { name: "React Router", icon: <SiReactrouter color="#ff0000" /> },
+    { name: "React Native", icon: <SiReact color="#61DAFB" /> },
+    { name: "Expo", icon: <SiExpo color="#339933" /> },
     { name: "TailwindCSS", icon: <SiTailwindcss color="#06B6D4" /> },
   ],
   backend: [
