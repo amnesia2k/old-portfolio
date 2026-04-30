@@ -2,7 +2,8 @@
 
 import React, { useEffect, useState } from "react";
 import { Card, CardContent } from "../ui/card";
-import { Github, ExternalLink, ChevronLeft, ChevronRight } from "lucide-react";
+import { ExternalLink, ChevronLeft, ChevronRight } from "lucide-react";
+import { SiGithub } from "react-icons/si";
 import { Button } from "../ui/button";
 import { getProjects, type Project } from "@/lib/getProjects";
 import { Badge } from "../ui/badge";
@@ -118,7 +119,7 @@ export default function Featured() {
                             target="_blank"
                             rel="noreferrer"
                           >
-                            <Github className="mr-1 h-4 w-4" />
+                            <SiGithub className="mr-1 h-4 w-4" />
                             Code
                           </a>
                         </Button>

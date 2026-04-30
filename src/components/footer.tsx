@@ -1,6 +1,7 @@
 import React from "react";
 import { Button } from "./ui/button";
-import { SiGithub, SiGmail, SiLinkedin, SiX } from "react-icons/si";
+import { SiGithub, SiGmail, SiX } from "react-icons/si";
+import { FaLinkedin } from "react-icons/fa6";
 
 export default function Footer() {
   return (
@@ -34,7 +35,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noreferrer"
               >
-                <SiLinkedin className="h-5 w-5" />
+                <FaLinkedin className="h-5 w-5" />
               </a>
             </Button>
             <Button
