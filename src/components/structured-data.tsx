@@ -3,7 +3,7 @@ export default function StructuredData() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Olatilewa Olatoye",
-    url: "https://olatilewa.dev",
+    url: "https://olathedev.netlify.app/",
     sameAs: [
       "https://github.com/amnesia2k",
       "https://linkedin.com/in/olatilewaolatoye",

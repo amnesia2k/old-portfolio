@@ -70,7 +70,7 @@ export const projects = [
       "Developer portfolio showcasing projects, skills, and contact info.",
     technologies: ["Next.js", "TailwindCSS", "React.js"],
     category: "Frontend",
-    link: "https://olatilewa.dev",
+    link: "https://olathedev.netlify.app/",
     github: "https://github.com/amnesia2k/portfolio",
     image: "/projects/portfolio.png",
     featured: false,

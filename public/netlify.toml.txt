@@ -1,5 +1,5 @@
 [[redirects]]
   from = "https://olathedev.netlify.app/*"
-  to = "https://olatilewa.dev/:splat"
+  to = "https://olathedev.netlify.app//:splat"
   status = 301
   force = true

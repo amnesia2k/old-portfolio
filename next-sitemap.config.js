@@ -1,5 +1,5 @@
 const config = {
-  siteUrl: "https://olatilewa.dev",
+  siteUrl: "https://olathedev.netlify.app/",
   generateRobotsTxt: true,
   sitemapSize: 7000,
   robotsTxtOptions: {

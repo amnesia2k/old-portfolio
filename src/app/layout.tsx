@@ -10,16 +10,16 @@ export const metadata: Metadata = {
   description:
     "This is my personal portfolio, showcasing my projects and skills.",
   keywords: "Olatilewa, portfolio, web development, frontend, React, Next.js",
-  authors: { name: "Olatilewa", url: "https://olatilewa.dev" },
+  authors: { name: "Olatilewa", url: "https://olathedev.netlify.app/" },
   openGraph: {
     title: "Olatilewa | Portfolio",
     description:
       "This is my personal portfolio, showcasing my projects and skills.",
-    url: "https://olatilewa.dev",
+    url: "https://olathedev.netlify.app/",
     siteName: "Olatilewa | Portfolio",
     images: [
       {
-        url: "https://olatilewa.dev/olatilewaa.jpg",
+        url: "https://olathedev.netlify.app//olatilewaa.jpg",
         width: 720,
         height: 720,
         alt: "Olatilewa Portfolio",
@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     title: "Olatilewa | Portfolio",
     description:
       "This is my personal portfolio, showcasing my projects and skills.",
-    images: ["https://olatilewa.dev/olatilewaa.jpg"],
+    images: ["https://olathedev.netlify.app//olatilewaa.jpg"],
   },
   icons: {
     icon: "/favicon.ico",
     // shortcut: "/favicon-16x16.png",
     // apple: "/apple-touch-icon.png",
   },
-  metadataBase: new URL("https://olatilewa.dev"),
+  metadataBase: new URL("https://olathedev.netlify.app/"),
 };
 
 export const viewport = {
