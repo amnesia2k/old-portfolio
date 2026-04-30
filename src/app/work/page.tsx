@@ -4,7 +4,8 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
-import { ExternalLink, Github, Mail } from "lucide-react";
+import { ExternalLink, Mail } from "lucide-react";
+import { FaGithub } from "react-icons/fa6";
 import Image from "next/image";
 import { getProjects, type Project } from "@/lib/getProjects";
 import { useEffect, useState } from "react";
@@ -124,7 +125,7 @@ export default function WorkPage() {
                               target="_blank"
                               rel="noopener noreferrer"
                             >
-                              <Github className="mr-2 h-4 w-4" />
+                              <FaGithub className="mr-2 h-4 w-4" />
                               Code
                             </a>
                           </Button>
